@@ -49,5 +49,4 @@ It also includes feature engineering (e.g., `total_ma`, `total_exudate`, `lesion
 - `DR_Classification_Debrecen.ipynb` — complete end-to-end ML pipeline
 - `dr_debrecen.csv` — dataset used by the notebook
 - `requirements.txt` — Python dependencies
-- `.gitignore` — excludes `venv/`
 
